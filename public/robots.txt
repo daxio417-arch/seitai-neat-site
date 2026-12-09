@@ -1,0 +1,7 @@
+# 公開URLは仮です。本番ドメインが決まったら、下の Sitemap 行を置き換えてください。
+# 置換する文字列: https://example.com
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
