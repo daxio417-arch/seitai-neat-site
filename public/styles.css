@@ -73,6 +73,20 @@ h1 {
   letter-spacing: 0.01em;
 }
 
+.hero h1 {
+  margin-bottom: 0.7rem;
+  font-size: clamp(2rem, 1.2rem + 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+}
+
+.hero-meaning {
+  margin: 0 0 1rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
 h2 {
   margin: 0 0 1rem;
   font-size: 1.5rem;
