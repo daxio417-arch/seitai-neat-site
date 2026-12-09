@@ -521,6 +521,25 @@ figure {
   margin: 0 0 0.65rem;
 }
 
+.quote .quote-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.quote .quote-kicker {
+  margin: 0.85rem 0 0.3rem;
+  color: var(--accent);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.quote .quote-title + .quote-kicker {
+  margin-top: 0;
+}
+
 .quote footer {
   color: var(--muted);
   font-size: 0.8125rem;
@@ -853,8 +872,8 @@ figcaption {
     max-width: 22rem;
   }
 
-  .quotes {
-    grid-template-columns: 1fr 1fr;
+  .quote-lead {
+    grid-column: 1 / -1;
   }
 
   .area-list {
