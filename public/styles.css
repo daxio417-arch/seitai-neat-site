@@ -498,6 +498,39 @@ figure {
   margin-bottom: 1rem;
 }
 
+.voice-note {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.quotes {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.quote {
+  margin: 0;
+  padding: 0.95rem 1rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.quote p {
+  margin: 0 0 0.65rem;
+}
+
+.quote footer {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.voice-legal {
+  margin-top: 0.9rem;
+}
+
 figcaption {
   margin-top: 0.4rem;
   color: var(--muted);
@@ -818,6 +851,10 @@ figcaption {
 
   .voice-photo {
     max-width: 22rem;
+  }
+
+  .quotes {
+    grid-template-columns: 1fr 1fr;
   }
 
   .area-list {
