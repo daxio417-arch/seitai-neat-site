@@ -3,6 +3,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cache-Control: public, max-age=0, must-revalidate
 
 /styles.css
   Cache-Control: public, max-age=86400
@@ -14,4 +15,4 @@
   Cache-Control: public, max-age=86400
 
 /images/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=86400
