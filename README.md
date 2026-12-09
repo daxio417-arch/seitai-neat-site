@@ -34,23 +34,17 @@ python3 -m http.server 8080
 
 ブラウザで `http://127.0.0.1:8080/` を開きます。ビルドコマンドはありません。
 
-## 公開前に置換する文字列
-
-次の2つは、表示・title・OGP・JSON-LD・`robots.txt`・`sitemap.xml` で同じ文字列に揃えてあります。それぞれ一括置換すれば足ります。
+## 公開URL
 
 店舗名は「美容整体neat【ビヨニー】」で確定しています。公開文の検索向けテキストにも「ビヨニー」を入れています。ヘッダーは「美容整体neat」の下に小さい「ビヨニー」です。
 
 想定するお客様は40代・50代の女性です。これは内部メモで、公開ページ・meta・構造化データには年代を書きません。
 
-| 仮の値 | 置き換えるもの |
-| --- | --- |
-| `https://example.com` | 本番の公開 URL（末尾スラッシュなしのオリジン。例: `https://neat.example`） |
+公開オリジンは `https://seitai-neat-site.pages.dev` です。独自ドメインはまだありません。canonical、`og:url`、`og:image`、`twitter:image`、JSON-LD の `@id` / `url` / `image`、`robots.txt` の Sitemap、`sitemap.xml` の `<loc>` は、このオリジンに揃えてあります。`robots.txt` は `Allow: /` です。
 
-`https://example.com` を置換すると、canonical、`og:url`、`og:image`、JSON-LD の `url`、`robots.txt` の Sitemap、`sitemap.xml` の `<loc>` がまとめて本番ドメインになります。
+独自ドメインを付けたら、そのオリジンへ一括で替えてください。
 
-本番ドメインへ替える前に公開すると、検索向けの URL が `https://example.com/` のままになります。公開前に置換してください。
-
-OGP 画像（`public/og.png`）は店名入りのテキストカードです。店名を変えたら画像も作り直してください。公開 URL はまだ仮です。
+OGP 画像（`public/og.png`）は店名入りのテキストカードです。店名を変えたら画像も作り直してください。
 
 ## プレースホルダー一覧
 
@@ -59,7 +53,7 @@ OGP 画像（`public/og.png`）は店名入りのテキストカードです。�
 - [ ] ロゴ（テキストロゴ。正式な図案は未定。店名は確定）
 - [ ] ファビコン（仮の図形。`favicon.svg` / `favicon-32.png` / `apple-touch-icon.png`）
 - [ ] OGP 画像（店名入りのテキストカード `og.png`。施術写真ではない）
-- [ ] 公開 URL `https://example.com`
+- [x] 公開 URL `https://seitai-neat-site.pages.dev`（独自ドメインは未設定）
 - [ ] 詳しい場所（番地・建物名は未掲載。「詳しい場所はLINEでご案内します。」）
 - [ ] 施術の流れ（実際の手順は未確認。ページの4ステップは目安の文章）
 
@@ -92,7 +86,7 @@ OGP 画像（`public/og.png`）は店名入りのテキストカードです。�
 - カテゴリ案: 第一候補は「整体院」。候補に無ければ「リラクゼーションサロン」を検討。病院、クリニック、鍼灸、あん摩マッサージは、資格と実態が確認できるまで選ばない。
 - サービス地域: 東京都世田谷区、神奈川県厚木市
 - 予約リンク: https://lin.ee/97ZpUUQ
-- ウェブサイト: 本番 URL（未定。仮は https://example.com/ ）
+- ウェブサイト: https://seitai-neat-site.pages.dev/
 
 説明文（公開用。年代は入れない。改行を含めて415字。上限750字）:
 
