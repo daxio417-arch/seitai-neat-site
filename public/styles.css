@@ -490,6 +490,10 @@ figure {
   margin: 0;
 }
 
+.about-main picture {
+  display: block;
+}
+
 .about-secondary {
   margin-top: 0.25rem;
 }
