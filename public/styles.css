@@ -402,6 +402,13 @@ a {
 .price .yen {
   font-size: 1.125rem;
   font-weight: 700;
+  white-space: nowrap;
+}
+
+.price-unit {
+  margin: -0.35rem 0 0.75rem;
+  color: var(--muted);
+  font-weight: 700;
 }
 
 .price .per {
