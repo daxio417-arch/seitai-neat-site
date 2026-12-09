@@ -560,6 +560,44 @@ figure {
   background: #161616;
 }
 
+.golf-block {
+  margin: 1.15rem calc(var(--pad) * -1) 0;
+}
+
+.golf-block video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 720 / 726;
+  object-fit: contain;
+  background: #111;
+  border-radius: 0;
+}
+
+.golf-block figcaption {
+  margin: 0.55rem 0 0;
+  padding-inline: var(--pad);
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .golf-block {
+    width: min(720px, calc(100vw - 2.5rem));
+    margin-top: 1.5rem;
+    margin-inline: calc((100% - min(720px, calc(100vw - 2.5rem))) / 2);
+  }
+
+  .golf-block video {
+    border-radius: 14px;
+  }
+
+  .golf-block figcaption {
+    padding-inline: 0;
+  }
+}
+
 .scene-gallery {
   margin-top: 1.75rem;
 }
