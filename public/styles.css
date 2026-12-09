@@ -621,37 +621,61 @@ figure {
 }
 
 .story .ba-scroll {
+  align-items: stretch;
   scroll-padding-inline: 0;
+}
+
+.story figure.ba-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
 .story picture {
   display: block;
+  flex: none;
 }
 
 .story .ba-card img {
+  flex: none;
+  width: 100%;
+  height: auto;
   background: var(--line);
+}
+
+.story figure.ba-card figcaption {
+  margin-top: 0.45rem;
 }
 
 .story-card-quote {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .story-quote {
+  flex: none;
   width: 100%;
   margin: 0;
-  padding: 1.15rem 1.05rem;
+  padding: 1rem 0.9rem;
   border: 1px solid var(--line);
   border-left: 4px solid var(--accent);
   border-radius: 14px;
   background: var(--card);
+  line-break: strict;
+  word-break: keep-all;
+  overflow-wrap: normal;
 }
 
 .story-quote p {
   margin: 0;
-  font-size: 1.0625rem;
+  font-size: 1rem;
   font-weight: 700;
-  line-height: 1.7;
+  line-height: 1.65;
+}
+
+.story-quote .nowrap {
+  display: inline-block;
 }
 
 .story-close {
