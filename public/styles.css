@@ -542,7 +542,15 @@ figure {
   scroll-snap-align: start;
 }
 
+.ba-card picture,
+.about-main picture,
+.about-secondary picture,
+.voice-photo picture {
+  display: block;
+}
+
 .ba-card img,
+.ba-card video,
 .about-main img,
 .about-secondary img,
 .voice-photo img {
@@ -550,6 +558,14 @@ figure {
   height: auto;
   border-radius: 14px;
   background: #161616;
+}
+
+.scene-gallery {
+  margin-top: 1.75rem;
+}
+
+.scene-gallery h3 {
+  margin-top: 0;
 }
 
 .ba-card figcaption {
