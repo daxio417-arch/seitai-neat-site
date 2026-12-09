@@ -40,11 +40,17 @@ body {
 
 @media (max-width: 767px) {
   body {
-    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+    /* Fixed booking bar is about 4.1rem. Extra room keeps the last button fully above it. */
+    padding-bottom: calc(6.75rem + env(safe-area-inset-bottom, 0px));
   }
 
   html {
-    scroll-padding-bottom: 5rem;
+    scroll-padding-bottom: calc(6.75rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .btn,
+  .faq summary {
+    scroll-margin-bottom: calc(6.75rem + env(safe-area-inset-bottom, 0px));
   }
 }
 
@@ -315,6 +321,12 @@ a {
   white-space: nowrap;
 }
 
+.hero-trial {
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .hero .btn {
   margin-bottom: 0.85rem;
 }
@@ -373,11 +385,34 @@ a {
   margin: 0;
 }
 
+.price-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
 .price-card {
   padding: 1.15rem 1.15rem 1.2rem;
   border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--card);
+}
+
+.price-card-trial {
+  border-color: #d7b2ab;
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+.price-kicker {
+  margin: 0 0 0.2rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.price-note {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
 }
 
 .price-card h3 {
@@ -1025,6 +1060,11 @@ figcaption {
   .reserve-panel .btn-block {
     width: auto;
     min-width: 16rem;
+  }
+
+  .price-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
   }
 
   .flow {
