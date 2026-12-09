@@ -1,6 +1,6 @@
-/* 美容整体neat
+/* 美容整体neat【ビヨニー】
    System fonts only. Do not add a webfont.
-   店舗名を変えるときは、このコメント内の「美容整体neat」も一緒に置換する。 */
+   店舗名を変えるときは、このコメント内の「美容整体neat【ビヨニー】」も一緒に置換する。 */
 
 :root {
   --paper: #f4efe8;
@@ -166,10 +166,31 @@ a {
   align-items: center;
   gap: 0.45rem;
   min-height: 48px;
+  min-width: 0;
   color: var(--ink);
-  font-size: 1.0625rem;
   font-weight: 700;
   text-decoration: none;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.logo-name {
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.logo-ruby {
+  color: var(--accent);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
 }
 
 .logo::before {
@@ -400,10 +421,61 @@ a {
   font-size: 0.9375rem;
 }
 
-.tax-note {
+.tax-note,
+.pay-note {
   margin: 0;
   color: var(--muted);
   font-size: 0.875rem;
+}
+
+.pay-note {
+  margin-top: 0.45rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.duration {
+  margin: 0 0 0.75rem;
+  font-weight: 700;
+}
+
+.visit-fee {
+  margin-top: 1rem;
+}
+
+.fee-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 0.85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.fee-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  font-weight: 700;
+}
+
+.fee-example {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: #f7f1ea;
+  font-size: 0.9375rem;
+}
+
+.area-list .fee {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 700;
 }
 
 .photo-placeholder {
